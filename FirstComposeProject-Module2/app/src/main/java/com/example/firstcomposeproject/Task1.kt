@@ -18,7 +18,7 @@ fun Hello(name: String?) {
 @Preview(showSystemUi = true)
 @Composable
 fun HelloNamePreview() {
-    Hello("Мария")
+    Hello("ЕГОР")
 }
 
 @Preview(showSystemUi = true)
