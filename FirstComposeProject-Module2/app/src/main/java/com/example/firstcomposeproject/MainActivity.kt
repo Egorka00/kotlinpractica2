@@ -20,7 +20,7 @@ class MainActivity : ComponentActivity() {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Box(Modifier.padding(innerPadding)) {
                         // Меняйте вызов под нужное задание:
-                        Hello("Мария")          // задание 1
+                        Hello("ЕГОР")          // задание 1
                         // Hello(null)          // задание 1, вариант с null
                         // WaterTracker()       // задание 8
                         // ShoppingCartScreen() // задание 10
